@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUpIcon, LocationPinIcon } from './Icons';
+import { ArrowUpIcon, LogoIcon } from './Icons';
 
 const Footer: React.FC = () => {
   const scrollToTop = () => {
@@ -10,24 +10,22 @@ const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="bg-brand-bg border-t border-brand-light-gray">
+    <footer className="bg-brand-light-gray border-t border-gray-200">
       <div className="container mx-auto px-6 py-8">
-        <div className="flex flex-col md:flex-row justify-between items-center gap-6">
-          <div className="text-center md:text-left">
-            <p className="font-serif text-lg font-semibold text-brand-deep-blue">Dr. Johanna Auvray Unglik</p>
-            <p className="text-sm text-brand-text">Psychologue Clinicienne - Thérapeute TCC</p>
-            <div className="flex items-center justify-center md:justify-start mt-2 text-sm text-brand-text">
-                <LocationPinIcon className="w-4 h-4 mr-2 flex-shrink-0" />
-                <span>45 Bd Gouvion-Saint-Cyr, 75017 Paris</span>
+        <div className="relative flex flex-col md:flex-row justify-between items-center gap-6 text-center md:text-left">
+          <div className="flex items-center gap-3">
+            <LogoIcon className="w-10 h-10" />
+            <div>
+              <p className="font-bold text-brand-deep-blue">Dr. Johanna Auvray Unglik</p>
+              <p className="text-sm text-brand-text">Psychologue Clinicienne - Paris 17</p>
             </div>
           </div>
-          <div className="text-center">
-            <p className="text-sm text-brand-text">&copy; {new Date().getFullYear()} - Tous droits réservés.</p>
-            <p className="text-xs text-gray-400 mt-1">Spécialités: Anxiété, Dépression, TOC, TDAH, TSA</p>
+          <div className="text-sm text-brand-text">
+            &copy; {new Date().getFullYear()} Johanna Auvray Unglik - Tous droits réservés.
           </div>
           <button 
             onClick={scrollToTop} 
-            className="w-12 h-12 bg-brand-soft-rose rounded-full flex items-center justify-center hover:bg-opacity-80 transition-colors"
+            className="w-12 h-12 bg-brand-soft-rose rounded-full flex items-center justify-center hover:bg-opacity-80 transition-colors absolute -top-14 right-0 md:static"
             aria-label="Retour en haut de la page"
           >
             <ArrowUpIcon className="w-6 h-6 text-white" />

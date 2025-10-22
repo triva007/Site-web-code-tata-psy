@@ -3,9 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dr. Johanna Auvray Unglik - Psychologue TCC Paris 17 | Anxiété, Dépression, TDAH</title>
-    <meta name="description" content="Psychologue clinicienne et thérapeute TCC à Paris 17 (Porte Maillot). Dr. Johanna Auvray Unglik accompagne adultes et adolescents pour anxiété, dépression, TOC, TDAH, TSA. Bilans neuropsychologiques. Contactez-la pour un premier échange.">
-    <meta name="keywords" content="psychologue paris 17, psychologue TCC paris, thérapie anxiété paris, TCC dépression, psychologue TDAH paris, bilan neuropsychologique paris 17, Johanna Auvray Unglik, Porte Maillot">
+    <title>Dr. Johanna Auvray - Psychologue TCC à Paris 17</title>
+    <meta name="description" content="Psychologue clinicienne et thérapeute TCC à Paris 17. Spécialiste anxiété, dépression, TOC, TDAH. Bilans neuropsychologiques. Contactez Dr. Johanna Auvray Unglik.">
+    <meta name="keywords" content="psychologue paris 17, tcc paris 17, thérapie anxiété paris, tdah, tsa, bilan neuropsychologique, johanna auvray">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,20 +15,33 @@
         theme: {
           extend: {
             colors: {
-              'brand-deep-blue': '#2C3E50', // Deep, calming navy/charcoal
-              'brand-soft-rose': '#E6A495', // Warm, inviting rose/terracotta
-              'brand-text': '#34495E',      // Dark slate blue for text
-              'brand-bg': '#FDFBF8',        // Warm off-white background
-              'brand-light-gray': '#ECF0F1',// Light gray for accents
+              'brand-deep-blue': '#2C3E50',
+              'brand-soft-rose': '#E74C6F',
+              'brand-light-gray': '#F4F6F7',
+              'brand-bg': '#FFFFFF',
+              'brand-text': '#5D6D7E',
             },
             fontFamily: {
-              'serif': ['Lora', 'serif'],
               'sans': ['Poppins', 'sans-serif'],
+              'serif': ['Lora', 'serif'],
+            },
+            borderRadius: {
+              'xl': '1rem',
+              '2xl': '1.5rem',
             }
           }
         }
       }
     </script>
+    <style>
+      .animate-fade-in {
+        animation: fadeIn 0.5s ease-in-out;
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+    </style>
   <script type="importmap">
 {
   "imports": {
@@ -39,7 +52,7 @@
 }
 </script>
 </head>
-  <body class="bg-brand-bg font-sans text-brand-text">
+  <body class="bg-brand-bg font-sans text-brand-text antialiased">
     <div id="root"></div>
     <script type="module" src="/index.tsx"></script>
   </body>

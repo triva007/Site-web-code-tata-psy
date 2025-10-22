@@ -10,22 +10,22 @@ const FaqItem: React.FC<FaqItemProps> = ({ question, children }) => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <div className="border-b border-gray-200 py-6">
+    <div className="bg-brand-accent rounded-xl shadow-sm overflow-hidden">
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="w-full flex justify-between items-center text-left"
+        className="w-full flex justify-between items-center text-left p-6"
         aria-expanded={isOpen}
       >
-        <h3 className="text-lg font-semibold text-brand-deep-blue">{question}</h3>
-        <span className="flex-shrink-0 ml-4">
-          {isOpen ? <MinusIcon className="w-6 h-6 text-brand-soft-rose" /> : <PlusIcon className="w-6 h-6 text-brand-text" />}
+        <h3 className="text-lg font-bold text-brand-primary">{question}</h3>
+        <span className="flex-shrink-0 ml-4 p-1 bg-brand-secondary/10 rounded-full">
+          {isOpen ? <MinusIcon className="w-6 h-6 text-brand-secondary" /> : <PlusIcon className="w-6 h-6 text-brand-secondary" />}
         </span>
       </button>
       <div
         className={`grid transition-all duration-300 ease-in-out ${isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}
       >
         <div className="overflow-hidden">
-            <div className="pt-4 text-brand-text leading-relaxed">
+            <div className="px-6 pb-6 text-brand-text leading-relaxed">
                 {children}
             </div>
         </div>
@@ -39,12 +39,10 @@ const Faq: React.FC = () => {
     <section id="faq" className="py-20 bg-brand-bg">
       <div className="container mx-auto px-6">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-serif text-brand-deep-blue mb-4">Questions fréquentes</h2>
-          <p className="text-lg text-brand-text max-w-3xl mx-auto">
-            Trouvez ici les réponses aux questions les plus couramment posées.
-          </p>
+            <span className="text-brand-secondary font-semibold">Des questions ?</span>
+          <h2 className="text-3xl md:text-4xl font-bold text-brand-primary mt-2">Réponses à vos interrogations</h2>
         </div>
-        <div className="max-w-3xl mx-auto">
+        <div className="max-w-3xl mx-auto space-y-4">
             <FaqItem question="Comment se déroule la première séance ?">
                 <p>La première séance est avant tout une rencontre. Elle nous permet de faire connaissance, d'explorer les raisons de votre consultation et de clarifier vos attentes. C'est un moment d'échange pour définir ensemble si et comment nous pouvons travailler, sans aucun engagement pour la suite.</p>
             </FaqItem>
