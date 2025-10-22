@@ -3,9 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dr. Johanna Auvray - Psychologue TCC à Paris 17</title>
-    <meta name="description" content="Psychologue clinicienne et thérapeute TCC à Paris 17. Spécialiste anxiété, dépression, TOC, TDAH. Bilans neuropsychologiques. Contactez Dr. Johanna Auvray Unglik.">
-    <meta name="keywords" content="psychologue paris 17, tcc paris 17, thérapie anxiété paris, tdah, tsa, bilan neuropsychologique, johanna auvray">
+    <title>Psychologue Paris 17 | Dr. Johanna Auvray Unglik | TCC & Bilans</title>
+    <meta name="description" content="Psychologue clinicienne et thérapeute TCC à Paris 17 (Porte Maillot). Anxiété, dépression, TOC, TDAH, TSA et bilans neuropsychologiques (QI, TDAH). Appel découverte gratuit 15–20 min.">
+    <meta name="keywords" content="psychologue paris 17, thérapeute tcc paris 17, bilan neuropsychologique paris, gestion anxiété paris, tdah adulte paris, psychologue tcc porte maillot, psychologie clinique paris 17">
+    <meta property="og:title" content="Psychologue Paris 17 | Dr. Johanna Auvray Unglik">
+    <meta property="og:description" content="Thérapie TCC et bilans neuropsychologiques à Paris 17. Appel découverte gratuit.">
+    <meta property="og:type" content="website">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,11 +18,13 @@
         theme: {
           extend: {
             colors: {
-              'brand-deep-blue': '#2C3E50',
-              'brand-soft-rose': '#E74C6F',
-              'brand-light-gray': '#F4F6F7',
-              'brand-bg': '#FFFFFF',
-              'brand-text': '#5D6D7E',
+              // Brand palette per brief
+              'brand-bg': '#FDFBF8',            // crème délicat
+              'brand-text': '#333D42',          // anthracite profond
+              'brand-primary': '#333D42',       // alias for headings
+              'brand-accent': '#D98A7A',        // terracotta rosé
+              'brand-secondary': '#F5DDC4',     // pêche clair
+              'brand-cream': '#F7F5F2',         // crème soutenu
             },
             fontFamily: {
               'sans': ['Poppins', 'sans-serif'],
@@ -28,19 +33,21 @@
             borderRadius: {
               'xl': '1rem',
               '2xl': '1.5rem',
+              '3xl': '2rem',
+            },
+            boxShadow: {
+              'soft': '0 10px 30px -10px rgba(0,0,0,0.1)'
             }
           }
         }
       }
     </script>
     <style>
-      .animate-fade-in {
-        animation: fadeIn 0.5s ease-in-out;
-      }
-      @keyframes fadeIn {
-        from { opacity: 0; transform: translateY(10px); }
-        to { opacity: 1; transform: translateY(0); }
-      }
+      /* Reveal on scroll */
+      .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+      .reveal-visible { opacity: 1; transform: translateY(0); }
+      .animate-fade-in { animation: fadeIn .6s ease-in-out both; }
+      @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
     </style>
   <script type="importmap">
 {
@@ -52,7 +59,7 @@
 }
 </script>
 </head>
-  <body class="bg-brand-bg font-sans text-brand-text antialiased">
+  <body class="bg-brand-bg font-sans text-brand-text antialiased selection:bg-brand-accent/20 selection:text-brand-primary">
     <div id="root"></div>
     <script type="module" src="/index.tsx"></script>
   </body>

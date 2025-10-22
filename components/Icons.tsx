@@ -3,11 +3,11 @@ import React from 'react';
 type IconProps = React.SVGProps<SVGSVGElement>;
 
 export const LogoIcon: React.FC<IconProps> = (props) => (
-    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" {...props}>
-        <circle cx="50" cy="50" r="48" stroke="#2C3E50" strokeWidth="4" fill="none" />
-        <path d="M35 65 Q 50 35, 65 65" stroke="#E74C6F" strokeWidth="5" fill="none" />
-        <path d="M35 45 H 65" stroke="#2C3E50" strokeWidth="4" fill="none" />
-    </svg>
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" {...props}>
+    <circle cx="50" cy="50" r="48" stroke="#333D42" strokeWidth="4" fill="none" />
+    <path d="M35 65 Q 50 35, 65 65" stroke="#D98A7A" strokeWidth="5" fill="none" />
+    <path d="M35 45 H 65" stroke="#333D42" strokeWidth="4" fill="none" />
+  </svg>
 );
 
 export const ArrowUpIcon: React.FC<IconProps> = (props) => (
@@ -110,7 +110,7 @@ export const CheckIcon: React.FC<IconProps> = (props) => (
     <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
   </svg>
 );
-{/* FIX: Add missing icon components */}
+// Additional icons
 export const RefreshIcon: React.FC<IconProps> = (props) => (
     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" {...props}>
         <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 12c0 1.232-.046 2.453-.138 3.662a4.006 4.006 0 0 1-3.7 3.7 48.678 48.678 0 0 1-7.324 0 4.006 4.006 0 0 1-3.7-3.7c-.092-1.21-.138-2.43-.138-3.662m15 0a48.667 48.667 0 0 0-7.5 0m7.5 0v-.346c0-1.232.046-2.453.138-3.662a4.006 4.006 0 0 0-3.7-3.7 48.678 48.678 0 0 0-7.324 0 4.006 4.006 0 0 0-3.7 3.7c.092 1.21.138 2.43.138 3.662m15 0a48.667 48.667 0 0 0-7.5 0" />

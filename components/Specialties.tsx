@@ -14,10 +14,10 @@ const specialties = [
 
 const Specialties: React.FC = () => {
   return (
-    <section id="specialites" className="py-20 bg-brand-bg">
+    <section id="specialites" className="py-20 bg-brand-bg reveal">
       <div className="container mx-auto px-6">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-serif text-brand-deep-blue mb-4">Mes spécialités</h2>
+          <h2 className="text-3xl md:text-4xl font-serif text-brand-primary mb-4">Mes spécialités</h2>
           <p className="text-lg text-brand-text max-w-3xl mx-auto">
             J'accompagne adolescents et adultes dans la compréhension et la gestion de diverses problématiques.
           </p>
@@ -26,7 +26,7 @@ const Specialties: React.FC = () => {
             <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-4">
                 {specialties.map((specialty, index) => (
                     <li key={index} className="flex items-start">
-                        <CheckCircleIcon className="w-6 h-6 text-brand-soft-rose mr-3 mt-1 flex-shrink-0" />
+                        <CheckCircleIcon className="w-6 h-6 text-brand-accent mr-3 mt-1 flex-shrink-0" />
                         <span>{specialty}</span>
                     </li>
                 ))}

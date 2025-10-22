@@ -26,30 +26,30 @@ const testimonialsData: Testimonial[] = [
 ];
 
 const TestimonialCard: React.FC<Testimonial> = ({ name, review }) => (
-  <div className="flex-shrink-0 w-80 md:w-96 bg-brand-bg p-8 rounded-2xl shadow-lg snap-center relative border border-gray-100">
+  <div className="flex-shrink-0 w-80 md:w-96 bg-brand-bg p-8 rounded-2xl shadow-soft snap-center relative border border-gray-100">
     <div className="flex items-center mb-4">
         {[...Array(5)].map((_, i) => <StarIcon key={i} className="w-5 h-5 text-yellow-500" />)}
     </div>
     <p className="text-brand-text italic mb-6 text-left">"{review}"</p>
-    <p className="font-semibold text-brand-deep-blue text-right">- {name}</p>
+    <p className="font-semibold text-brand-primary text-right">- {name}</p>
     <div className="absolute top-6 right-6">
-        <QuoteIcon className="w-12 h-12 text-brand-soft-rose/10" />
+        <QuoteIcon className="w-12 h-12 text-brand-accent/10" />
     </div>
   </div>
 );
 
 const Testimonials: React.FC = () => {
   return (
-    <section id="temoignages" className="py-20 bg-brand-light-gray overflow-hidden">
+    <section id="temoignages" className="py-20 bg-brand-cream overflow-hidden reveal">
       <div className="container mx-auto px-6">
         <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-serif text-brand-deep-blue mb-4">Ce que disent mes patients</h2>
+            <h2 className="text-3xl md:text-4xl font-serif text-brand-primary mb-4">Ce que disent mes patients</h2>
              <p className="text-lg text-brand-text max-w-2xl mx-auto">
                 Des retours qui témoignent d'un cheminement vers le mieux-être.
              </p>
         </div>
         <div className="relative">
-            <div className="flex overflow-x-auto space-x-8 pb-8 snap-x snap-mandatory scrollbar-thin scrollbar-thumb-brand-soft-rose scrollbar-track-brand-light-gray">
+            <div className="flex overflow-x-auto space-x-8 pb-8 snap-x snap-mandatory scrollbar-thin scrollbar-thumb-brand-accent scrollbar-track-brand-cream">
                 {testimonialsData.map((testimonial, index) => (
                     <TestimonialCard key={index} {...testimonial} />
                 ))}
